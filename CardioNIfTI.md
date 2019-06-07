@@ -18,5 +18,5 @@ filenames
 
 for (j in filenames){file_dir<-file.path(cur_dir,j)
                      setwd(file_dir)
-                     shell(paste(headertool,"LVSA.nii.gz"," LVSA.nii.gz -reset)}
+                     shell(paste(headertool,"LVSA.nii.gz"," LVSA.nii.gz -reset")}
 ```
